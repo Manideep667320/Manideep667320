@@ -21,7 +21,7 @@
 
 I build Generative AI, LLM, and Agentic AI systems — including Retrieval-Augmented Generation (RAG), AI agents, and multi-agent workflows — taking each from a vaguely defined problem to a tested and deployed application.
 
-I'm a final-year B.Tech Computer Science student specializing in AI &amp; Machine Learning at KG Reddy College of Engineering &amp; Technology, with a CGPA of 8.37. Previously, I worked as a Backend AI Engineer Intern at FlyRank AI, based in Hyderabad, India.
+I'm a final-year B.Tech Computer Science student specialising in AI &amp; Machine Learning at KG Reddy College of Engineering &amp; Technology. I worked as a Backend AI Engineer Intern at FlyRank AI, based in Hyderabad, India.
 
 <h3>How I Approach Engineering</h3>
 
@@ -38,7 +38,7 @@ I start with the problem, not the model.
 
 **Backend AI Engineer Intern — FlyRank AI**
 
-Worked on backend AI engineering, FastAPI services, and DevOps-related workflows.
+Worked on backend AI engineering, FastAPI services, and workflows.
 
 **Earlier Internships**
 
